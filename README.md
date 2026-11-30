@@ -1,2 +1,46 @@
-# Thor-Client-Android
-Official Thor Client Android downloads and signed APK updates. Demon Slayer (101XP).
+# Thor™ Online Client — Android
+
+## İndir / Download — Android APK
+
+| Sürüm / Variant | APK indir / Download | Yayın sayfası / Release |
+| --- | --- | --- |
+| ARM64 0.9.11 — Uyumlu telefon ve tabletler / Compatible phones and tablets | [ARM64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.11/Thor-Online-Client-0.9.11-ARM64.apk) | [Android 0.9.11](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.11) |
+| x64 0.9.11 — Uyumlu x64 emülatörler / Compatible x64 emulators | [x64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.11/Thor-Online-Client-0.9.11-x64.apk) | [Android 0.9.11](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.11) |
+
+[SHA256 dosya doğrulaması / File checksums](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.11/SHA256SUMS.txt)
+
+## Türkçe
+
+Thor Online Client; Demon Slayer (101XP), Wartune, Wartune Reborn ve Legend Online platformları için Android istemcisidir. Platform ve sunucu seçimi, kalıcı oyun önbelleği, çözünürlük ve FPS ayarı ile yakınlaştırma desteği bulunur.
+
+Arayüz Türkçe, İngilizce, Almanca, Rusça ve Fransızca destekler; sistem diline göre otomatik seçim yapabilir.
+
+### Kurulum ve giriş
+
+1. ARM64 telefon/tablet için ARM64 APK'yı; MEmu gibi uyumlu x64 Android emülatörleri için x64 APK'yı indirin ve kurun.
+2. Uygulamada Thor üyeliği oluşturup e-postanızı doğrulayın veya mevcut üyeliğinizle giriş yapın.
+3. Oyun platformunu ve sunucuyu seçip oyun hesabınızla giriş yapın. Thor üyeliği ile oyun hesabı ayrı girişlerdir.
+
+### Deneme ve lisans
+
+Yeni üyeliklerde e-posta doğrulamasından sonra **7 günlük ücretsiz deneme** başlar. Yeniden kurulum deneme süresini sıfırlamaz.
+
+[Android lisansı — 5 USD / 1 ay](https://ko-fi.com/s/3704113283). Shop ödemesi tek seferliktir; otomatik yenileme yoktur. Ko-fi ödemesinde üyeliğinizde doğruladığınız e-postayı kullanın. Ödeme sonrası uygulamaya dönüp **Ödemeyi Kontrol Et** düğmesine dokunun.
+
+## English
+
+Thor Online Client is an Android client for Demon Slayer (101XP), Wartune, Wartune Reborn and Legend Online platforms. It includes platform/server selection, persistent game cache, resolution and FPS settings, and zoom controls.
+
+The interface supports Turkish, English, German, Russian and French, with automatic selection based on the system language.
+
+### Installation and sign-in
+
+1. Install the ARM64 APK on compatible ARM64 phones/tablets, or the x64 APK on compatible x64 Android emulators such as MEmu.
+2. Create a Thor membership and verify your email, or sign in with your existing membership.
+3. Choose your platform and server, then sign in with your game account. Thor membership and game accounts use separate sign-ins.
+
+### Trial and license
+
+New memberships receive a **free seven-day trial** after email verification. Reinstalling does not restart the trial.
+
+[Android license — USD 5 / one month](https://ko-fi.com/s/3704113283). This is a one-time Shop payment with no automatic renewal. Use your verified membership email at Ko-fi checkout, then return to the app and tap **Check payment**.
