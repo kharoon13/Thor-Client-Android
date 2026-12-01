@@ -4,14 +4,14 @@
 
 | Sürüm / Variant | APK indir / Download | Yayın sayfası / Release |
 | --- | --- | --- |
-| ARM64 0.9.11 — Uyumlu telefon ve tabletler / Compatible phones and tablets | [ARM64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.11/Thor-Online-Client-0.9.11-ARM64.apk) | [Android 0.9.11](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.11) |
-| x64 0.9.11 — Uyumlu x64 emülatörler / Compatible x64 emulators | [x64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.11/Thor-Online-Client-0.9.11-x64.apk) | [Android 0.9.11](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.11) |
+| ARM64 0.9.14 — Uyumlu telefon ve tabletler / Compatible phones and tablets | [ARM64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.14/Thor-Online-Client-0.9.14-ARM64.apk) | [Android 0.9.14](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.14) |
+| x64 0.9.14 — Uyumlu x64 emülatörler / Compatible x64 emulators | [x64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.14/Thor-Online-Client-0.9.14-x64.apk) | [Android 0.9.14](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.14) |
 
-[SHA256 dosya doğrulaması / File checksums](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.11/SHA256SUMS.txt)
+[SHA256 dosya doğrulaması / File checksums](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.14/SHA256SUMS.txt)
 
 ## Türkçe
 
-Thor Online Client; Demon Slayer (101XP), Wartune, Wartune Reborn ve Legend Online platformları için Android istemcisidir. Platform ve sunucu seçimi, kalıcı oyun önbelleği, çözünürlük ve FPS ayarı ile yakınlaştırma desteği bulunur.
+Thor Online Client; Demon Slayer (101XP), Wartune, Wartune Reborn ve Legend Online platformları için Android istemcisidir. Platform ve sunucu seçimi, kalıcı oyun önbelleği, ekran oranına göre otomatik oyun alanı, FPS ayarı ve %50–200 yakınlaştırma desteği bulunur. Özel çözünürlük/DPI girişi kaldırılmıştır.
 
 Arayüz Türkçe, İngilizce, Almanca, Rusça ve Fransızca destekler; sistem diline göre otomatik seçim yapabilir.
 
@@ -29,7 +29,7 @@ Yeni üyeliklerde e-posta doğrulamasından sonra **7 günlük ücretsiz deneme*
 
 ## English
 
-Thor Online Client is an Android client for Demon Slayer (101XP), Wartune, Wartune Reborn and Legend Online platforms. It includes platform/server selection, persistent game cache, resolution and FPS settings, and zoom controls.
+Thor Online Client is an Android client for Demon Slayer (101XP), Wartune, Wartune Reborn and Legend Online platforms. It includes platform/server selection, persistent game cache, automatic game fitting, FPS settings, and 50–200% zoom controls. Custom resolution/DPI input has been removed.
 
 The interface supports Turkish, English, German, Russian and French, with automatic selection based on the system language.
 
