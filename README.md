@@ -4,10 +4,10 @@
 
 | Sürüm / Variant | APK indir / Download | Yayın sayfası / Release |
 | --- | --- | --- |
-| ARM64 0.9.15 — Uyumlu telefon ve tabletler / Compatible phones and tablets | [ARM64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.15/Thor-Online-Client-0.9.15-ARM64.apk) | [Android 0.9.15](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.15) |
-| x64 0.9.15 — Uyumlu x64 emülatörler / Compatible x64 emulators | [x64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.15/Thor-Online-Client-0.9.15-x64.apk) | [Android 0.9.15](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.15) |
+| ARM64 0.9.17 — Uyumlu telefon ve tabletler / Compatible phones and tablets | [ARM64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.17/Thor-Online-Client-0.9.17-ARM64.apk) | [Android 0.9.17](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.17) |
+| x64 0.9.17 — Uyumlu x64 emülatörler / Compatible x64 emulators | [x64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.17/Thor-Online-Client-0.9.17-x64.apk) | [Android 0.9.17](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.17) |
 
-[SHA256 dosya doğrulaması / File checksums](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.15/SHA256SUMS.txt)
+[SHA256 dosya doğrulaması / File checksums](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.17/SHA256SUMS.txt)
 
 ## Türkçe
 
