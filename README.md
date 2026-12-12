@@ -4,10 +4,10 @@
 
 | Sürüm / Variant | APK indir / Download | Yayın sayfası / Release |
 | --- | --- | --- |
-| ARM64 0.9.17 — Uyumlu telefon ve tabletler / Compatible phones and tablets | [ARM64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.17/Thor-Online-Client-0.9.17-ARM64.apk) | [Android 0.9.17](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.17) |
-| x64 0.9.17 — Uyumlu x64 emülatörler / Compatible x64 emulators | [x64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.17/Thor-Online-Client-0.9.17-x64.apk) | [Android 0.9.17](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.17) |
+| ARM64 0.9.18 — Uyumlu telefon ve tabletler / Compatible phones and tablets | [ARM64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.18/Thor-Online-Client-0.9.18-ARM64.apk) | [Android 0.9.18](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.18) |
+| x64 0.9.18 — Uyumlu x64 emülatörler / Compatible x64 emulators | [x64 APK indir](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.18/Thor-Online-Client-0.9.18-x64.apk) | [Android 0.9.18](https://github.com/kharoon13/Thor-Client-Android/releases/tag/v0.9.18) |
 
-[SHA256 dosya doğrulaması / File checksums](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.17/SHA256SUMS.txt)
+[SHA256 dosya doğrulaması / File checksums](https://github.com/kharoon13/Thor-Client-Android/releases/download/v0.9.18/SHA256SUMS.txt)
 
 ## Türkçe
 
@@ -23,7 +23,7 @@ Arayüz Türkçe, İngilizce, Almanca, Rusça ve Fransızca destekler; sistem di
 
 ### Deneme ve lisans
 
-Yeni üyeliklerde e-posta doğrulamasından sonra **7 günlük ücretsiz deneme** başlar. Yeniden kurulum deneme süresini sıfırlamaz.
+Yeni üyeliklerde e-posta doğrulamasından sonra **7 günlük ücretsiz deneme** başlar. Yeniden kurulum veya farklı cihazda giriş deneme süresini sıfırlamaz. Cihaz sayısı sınırı yoktur; üyelik ve lisans bitişi kontrol edilir.
 
 [Android lisansı — 5 USD / 1 ay](https://ko-fi.com/s/3704113283). Shop ödemesi tek seferliktir; otomatik yenileme yoktur. Ko-fi ödemesinde üyeliğinizde doğruladığınız e-postayı kullanın. Ödeme sonrası uygulamaya dönüp **Ödemeyi Kontrol Et** düğmesine dokunun.
 
@@ -41,14 +41,14 @@ The interface supports Turkish, English, German, Russian and French, with automa
 
 ### Trial and license
 
-New memberships receive a **free seven-day trial** after email verification. Reinstalling does not restart the trial.
+New memberships receive a **free seven-day trial** after email verification. Reinstalling or signing in on another device does not restart the trial. There is no device-count limit; membership and license expiry remain enforced.
 
 [Android license — USD 5 / one month](https://ko-fi.com/s/3704113283). This is a one-time Shop payment with no automatic renewal. Use your verified membership email at Ko-fi checkout, then return to the app and tap **Check payment**.
 
 ## Hızlı açılış ve güncelleme / Fast startup and updates
 
-Geçerli lisans kaydıyla açılış sunucu yanıtını beklemez; kontrol açılıştan sonra ve 30 dakikada bir arka planda yapılır. Yeni güncelleyici imzalı manifestten ARM64 veya x64 dosyasını seçer. Eski MEmu/x64 kurulumunda önce 0.9.15 x64 APK'yı elle kurun; sonraki güncellemeler uygun mimariyi seçer. Android kurulum onayı gerekir.
+Geçerli lisans kaydıyla açılış sunucu yanıtını beklemez; kontrol açılıştan sonra ve 30 dakikada bir arka planda yapılır. Yeni güncelleyici imzalı manifestten ARM64 veya x64 dosyasını seçer. Eski sürümde güncelleme doğrulanamıyorsa uygun 0.9.18 APK’yı bir kez mevcut uygulamanın üzerine kurun; sonraki güncellemeler uygun mimariyi seçer. Android kurulum onayı gerekir.
 
-A valid cached license opens without waiting for the server; checks run in the background after startup and every 30 minutes. The new updater chooses the signed ARM64 or x64 package. Existing MEmu/x64 users must first install the 0.9.15 x64 APK manually; later updates select the matching architecture. Android installation approval is still required.
+A valid cached license opens without waiting for the server; checks run in the background after startup and every 30 minutes. The new updater chooses the signed ARM64 or x64 package. If update verification fails in an older version, install the matching 0.9.18 APK once over the existing app; subsequent updates select the correct architecture. Android installation approval is still required.
 
 Destek / Support: thorclientmobilpc@gmail.com
